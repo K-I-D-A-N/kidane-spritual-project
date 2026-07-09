@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Georgia", "Playfair Display", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Georgia", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Color Palette */
+  --color-burgundy-900: #4A1010;
+  --color-burgundy-800: #5C1515;
+  --color-burgundy-700: #6B1D1D; /* Primary Deep Burgundy */
+  --color-burgundy-600: #822727;
+  --color-burgundy-500: #9B3333;
+  --color-burgundy-100: #F3EAEA;
+
+  --color-gold-600: #B89228;
+  --color-gold-500: #D4AF37; /* Gold */
+  --color-gold-400: #E5C354;
+  --color-gold-300: #F0D776;
+  --color-gold-100: #FAF5DF;
+
+  --color-warm-ivory: #F8F4E9; /* Background */
+  --color-soft-cream: #FFFDF7; /* Cards */
+  --color-dark-brown: #3D2C1E; /* Text */
+  --color-sepia-bg: #F4ECCF;
+}
+
+body {
+  font-family: "Georgia", "Playfair Display", serif;
+  background-color: #F8F4E9;
+  color: #3D2C1E;
+}
+
+/* Custom global styles for sepia & dark themes */
+.sepia-theme {
+  background-color: #F4ECCF;
+  color: #43301B;
+}
+
+.sepia-theme .bg-warm-ivory {
+  background-color: #ECE2BF;
+}
+
+.sepia-theme .bg-soft-cream {
+  background-color: #FDF9EA;
+}
+
+.sepia-theme .text-dark-brown {
+  color: #352514;
+}
+
+/* Elegant scrollbars for scrollable readings */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 29, 29, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 29, 29, 0.4);
+}
+

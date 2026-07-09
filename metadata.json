@@ -1,0 +1,6 @@
+{
+  "name": "Kidane",
+  "description": "Ethiopian Orthodox Tewahedo Spiritual Companion App with daily prayers, calendar, fasting, scriptures, and hymns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
